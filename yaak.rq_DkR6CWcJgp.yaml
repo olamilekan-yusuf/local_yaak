@@ -1,0 +1,31 @@
+type: http_request
+model: http_request
+id: rq_DkR6CWcJgp
+createdAt: 2025-11-14T17:19:33.377582
+updatedAt: 2025-11-14T17:59:14.892512
+workspaceId: wk_NMJxa9YqUP
+folderId: fl_AAFreSMFwv
+authentication:
+  token: ${[ secure(value=b64'WUVOQ19lVUUwYXpOdVF3SEY2LzhVc1psUGk5eGpKVXpoTmJ5TXhURnRNTm90VHFRWWkreVBUSFlVcHIvVDByNWdIQ0ovdTg2b29LRStsMjU4RkUyQkllazRFN290cG1FPQ') ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: Get Transactions
+sortPriority: -0.0001
+url: ${[ Flowbit_Server ]}/transactions/me
+urlParameters:
+- enabled: true
+  name: startDate
+  value: 2025-10-05
+  id: YpkFSSwYFM
+- enabled: true
+  name: endDate
+  value: 2025-10-15
+  id: HXIFJ2pinj
+- enabled: true
+  name: ''
+  value: ''
+  id: qs0uc4ZhZJ
