@@ -1,0 +1,18 @@
+type: http_request
+model: http_request
+id: rq_hES9fm2C5r
+createdAt: 2025-11-22T08:42:42.628843
+updatedAt: 2025-11-22T08:47:05.112814
+workspaceId: wk_NMJxa9YqUP
+folderId: fl_qBFD9cBV7b
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: Get Supported Banks
+sortPriority: -0.0002
+url: ${[ Flowbit_Server ]}/misc/supported-banks
+urlParameters: []

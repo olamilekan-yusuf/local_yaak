@@ -2,12 +2,11 @@ type: http_request
 model: http_request
 id: rq_DkR6CWcJgp
 createdAt: 2025-11-14T17:19:33.377582
-updatedAt: 2025-11-14T17:59:14.892512
+updatedAt: 2025-11-22T19:59:11.836607
 workspaceId: wk_NMJxa9YqUP
 folderId: fl_AAFreSMFwv
-authentication:
-  token: ${[ secure(value=b64'WUVOQ19lVUUwYXpOdVF3SEY2LzhVc1psUGk5eGpKVXpoTmJ5TXhURnRNTm90VHFRWWkreVBUSFlVcHIvVDByNWdIQ0ovdTg2b29LRStsMjU4RkUyQkllazRFN290cG1FPQ') ]}
-authenticationType: bearer
+authentication: {}
+authenticationType: null
 body: {}
 bodyType: null
 description: ''
@@ -19,7 +18,7 @@ url: ${[ Flowbit_Server ]}/transactions/me
 urlParameters:
 - enabled: true
   name: startDate
-  value: 2025-10-05
+  value: 2025-10-01
   id: YpkFSSwYFM
 - enabled: true
   name: endDate
@@ -28,4 +27,4 @@ urlParameters:
 - enabled: true
   name: ''
   value: ''
-  id: qs0uc4ZhZJ
+  id: 85RtNIV2u8
